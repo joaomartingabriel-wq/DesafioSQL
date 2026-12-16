@@ -1,4 +1,4 @@
- 1. vw_pedidos_completos — consolida pedido, cliente, itens, pagamento e
+-- 1. vw_pedidos_completos — consolida pedido, cliente, itens, pagamento e
 
 CREATE OR REPLACE VIEW vw_pedidos_completos AS
 SELECT

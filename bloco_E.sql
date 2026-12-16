@@ -1,4 +1,4 @@
-- 1. Classificar pedidos por prazo de entrega: "adiantado", "no prazo" ou
+-- 1. Classificar pedidos por prazo de entrega: "adiantado", "no prazo" ou
 --    "atrasado" (data real de entrega x data estimada).
 --    OBS: só faz sentido para pedidos já entregues 
 --    pedidos ainda em trânsito ou cancelados não têm data real.

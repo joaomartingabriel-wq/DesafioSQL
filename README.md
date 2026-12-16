@@ -2,6 +2,11 @@
 
 Este repositório reúne as consultas desenvolvidas ao longo do desafio, organizadas em blocos por tópico, usando o dataset público da Olist carregado em um banco Postgres (schema `public`, database `neondb`).
 
+## Como rodar
+
+1. Crie um banco Postgres (o desafio usou o Neon) e importe os CSVs do [dataset público da Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) no schema `public`, mantendo os nomes originais das tabelas (`olist_orders_dataset` etc.).
+2. Abra cada `bloco_X.sql` no seu cliente SQL (DBeaver, psql) e execute as consultas na ordem.
+
 ## Estrutura dos blocos
 
 | Bloco | Tópico |
